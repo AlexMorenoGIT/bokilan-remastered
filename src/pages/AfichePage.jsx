@@ -91,7 +91,7 @@ export default function AfichePage() {
             {/* Date */}
             <div className="date-banner">
               <div className="date-deco" />
-              <span className="date-text">SAMEDI 21 MARS</span>
+              <span className="date-text">DATE À DÉFINIR</span>
               <div className="date-deco" />
             </div>
 
